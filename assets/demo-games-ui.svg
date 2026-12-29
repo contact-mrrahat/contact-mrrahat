@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img" aria-label="JavaScript Interactive Apps &amp; Graphic Design Suite">
+  <defs>
+    <linearGradient id="gbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#291c09"/>
+      <stop offset="100%" stop-color="#0d0f17"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="340" rx="18" fill="url(#gbg)"/>
+  <rect x="1" y="1" width="638" height="338" rx="17" fill="none" stroke="#fbbf24" stroke-opacity="0.28"/>
+
+  <g transform="translate(32, 28)">
+    <!-- Left Card: JS Game -->
+    <rect width="276" height="206" rx="14" fill="#161925" stroke="#f59e0b" stroke-opacity="0.4"/>
+    <text x="20" y="32" fill="#fcd34d" font-family="monospace" font-size="11" font-weight="700">🎮 INTERACTIVE JS GAME</text>
+    <text x="20" y="58" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">Number Guessing Game</text>
+    <rect x="20" y="76" width="236" height="64" rx="10" fill="#0d1018"/>
+    <text x="138" y="106" text-anchor="middle" fill="#fbbf24" font-family="monospace" font-size="22" font-weight="700">?  →  42  ✓</text>
+    <text x="138" y="128" text-anchor="middle" fill="#9ca3af" font-family="sans-serif" font-size="10.5">Score Tracking &amp; Instant Hints</text>
+    <rect x="20" y="156" width="126" height="30" rx="15" fill="#d97706"/>
+    <text x="83" y="175" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="700">Play in Browser</text>
+
+    <!-- Right Card: Bootstrap & Visual UI -->
+    <g transform="translate(298, 0)">
+      <rect width="278" height="206" rx="14" fill="#161925" stroke="#38bdf8" stroke-opacity="0.4"/>
+      <text x="20" y="32" fill="#7dd3fc" font-family="monospace" font-size="11" font-weight="700">🎨 BOOTSTRAP + PS / AI</text>
+      <text x="20" y="58" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">UI &amp; Brand Design Suite</text>
+      <rect x="20" y="76" width="110" height="64" rx="10" fill="#001e36" stroke="#31a8ff"/>
+      <text x="75" y="116" text-anchor="middle" fill="#31a8ff" font-family="sans-serif" font-size="24" font-weight="800">Ps</text>
+      <rect x="146" y="76" width="112" height="64" rx="10" fill="#330000" stroke="#ff9a00"/>
+      <text x="202" y="116" text-anchor="middle" fill="#ff9a00" font-family="sans-serif" font-size="24" font-weight="800">Ai</text>
+      <text x="20" y="174" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">Bootstrap 5 Web + Vector Branding</text>
+    </g>
+  </g>
+
+  <rect x="32" y="258" width="114" height="24" rx="12" fill="#22c55e" fill-opacity="0.18" stroke="#22c55e" stroke-opacity="0.5"/>
+  <text x="89" y="274" text-anchor="middle" fill="#86efac" font-family="sans-serif" font-size="10.5" font-weight="700">● MULTI DEMOS</text>
+  <text x="158" y="275" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">JS Mini-Apps, Bootstrap UI &amp; Visual Craft</text>
+  <text x="32" y="304" fill="#9ca3af" font-family="sans-serif" font-size="12.5">Playable JS Games · Bootstrap 5 Layouts · Collaboration Builds · Adobe Ps &amp; Ai</text>
+</svg>

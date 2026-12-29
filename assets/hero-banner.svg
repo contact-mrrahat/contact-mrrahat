@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="Mostafizur Rahman Rahat — Web, Flutter &amp; Smart-Home IoT Developer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0d13"/>
+      <stop offset="52%" stop-color="#131724"/>
+      <stop offset="100%" stop-color="#1c1411"/>
+    </linearGradient>
+    <radialGradient id="glowOrange" cx="84%" cy="24%" r="45%">
+      <stop offset="0%" stop-color="#ea6c11" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#ea6c11" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="16%" cy="82%" r="45%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff8a3d"/>
+      <stop offset="55%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c2233" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#10141f" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1200" height="350" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="350" rx="22" fill="url(#glowOrange)"/>
+  <rect width="1200" height="350" rx="22" fill="url(#glowTeal)"/>
+  <rect width="1200" height="350" rx="22" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="348" rx="21" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.5"/>
+
+  <!-- Status Pill -->
+  <g transform="translate(56, 42)">
+    <rect width="318" height="32" rx="16" fill="#172030" stroke="#34d399" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="18" cy="16" r="5" fill="#22c55e"/>
+    <text x="32" y="20.5" fill="#d1fae5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4">OPEN TO WEB, FLUTTER &amp; IT ROLES · PABNA, BD</text>
+  </g>
+
+  <!-- Name & Title -->
+  <text x="56" y="130" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" letter-spacing="-0.6">Mostafizur Rahman Rahat</text>
+  <text x="56" y="168" fill="url(#accent)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="19.5" font-weight="700">Frontend Web &amp; Flutter Developer · Smart-Home IoT Engineer · Visual Designer</text>
+
+  <!-- Bio Summary -->
+  <text x="56" y="206" fill="#b7c0d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="14.5">B.Sc. in CSE @ Northern University Bangladesh · Creator of TinkerNest (Flutter + ESP32 IoT)</text>
+  <text x="56" y="229" fill="#94a0b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="14.5">5+ yrs building fast React &amp; Tailwind interfaces, custom relay hardware, and Adobe Ps &amp; Ai brand visuals.</text>
+
+  <!-- Skill Chips Row -->
+  <g transform="translate(56, 262)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="136" height="34" rx="10" fill="#1b2232" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="68" y="21.5" text-anchor="middle" fill="#e0f2fe">⚛️ React &amp; Tailwind</text>
+
+    <rect x="148" y="0" width="152" height="34" rx="10" fill="#1b2232" stroke="#34d399" stroke-opacity="0.4"/>
+    <text x="224" y="21.5" text-anchor="middle" fill="#d1fae5">📱 Flutter + ESP32 IoT</text>
+
+    <rect x="312" y="0" width="158" height="34" rx="10" fill="#1b2232" stroke="#f59e0b" stroke-opacity="0.4"/>
+    <text x="391" y="21.5" text-anchor="middle" fill="#fef3c7">🎨 Photoshop &amp; Ai</text>
+
+    <rect x="482" y="0" width="144" height="34" rx="10" fill="#1b2232" stroke="#a78bfa" stroke-opacity="0.4"/>
+    <text x="554" y="21.5" text-anchor="middle" fill="#ede9fe">🤖 Claude AI Dev</text>
+  </g>
+
+  <!-- Right Side Interactive Architecture Card -->
+  <g transform="translate(808, 44)">
+    <rect width="336" height="262" rx="18" fill="url(#cardBg)" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.2"/>
+    <!-- Window Dots -->
+    <circle cx="22" cy="22" r="5" fill="#ef4444"/>
+    <circle cx="38" cy="22" r="5" fill="#f59e0b"/>
+    <circle cx="54" cy="22" r="5" fill="#22c55e"/>
+    <text x="76" y="26" fill="#94a3b8" font-family="'Consolas', 'Courier New', monospace" font-size="11.5">rahat@portfolio:~/stack</text>
+    <line x1="0" y1="42" x2="336" y2="42" stroke="#ffffff" stroke-opacity="0.08"/>
+
+    <!-- Monogram Badge -->
+    <rect x="22" y="58" width="44" height="44" rx="11" fill="#0d0f14" stroke="#ea6c11" stroke-width="1.5"/>
+    <text x="44" y="88" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="24" font-weight="800">M</text>
+    <text x="80" y="76" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">Engineering Snapshot</text>
+    <text x="80" y="95" fill="#fb923c" font-family="'Consolas', 'Courier New', monospace" font-size="12">2021 → 2026 · Full Craft</text>
+
+    <!-- Metrics Rows -->
+    <g transform="translate(22, 120)" font-family="'Consolas', 'Courier New', monospace" font-size="12.2">
+      <rect width="292" height="32" rx="8" fill="#0d111a"/>
+      <text x="12" y="20" fill="#94a3b8">Web &amp; UI</text>
+      <text x="280" y="20" text-anchor="end" fill="#38bdf8" font-weight="700">5+ Yrs · 15+ Builds</text>
+
+      <rect y="40" width="292" height="32" rx="8" fill="#0d111a"/>
+      <text x="12" y="60" fill="#94a3b8">IoT Suite</text>
+      <text x="280" y="60" text-anchor="end" fill="#34d399" font-weight="700">TinkerNest ESP32</text>
+
+      <rect y="80" width="292" height="32" rx="8" fill="#0d111a"/>
+      <text x="12" y="100" fill="#94a3b8">Degree</text>
+      <text x="280" y="100" text-anchor="end" fill="#fbbf24" font-weight="700">B.Sc. CSE @ NUB</text>
+    </g>
+
+    <text x="168" y="250" text-anchor="middle" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">🌐 mostafizur.rahmanrahat.workers.dev ↗</text>
+  </g>
+</svg>
